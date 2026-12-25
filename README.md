@@ -27,6 +27,7 @@ Open-source **Python CLI tools** (`uv`), **Turkish accounting & tax automation**
 | [`luca-yansitma`](https://github.com/taragay-mk/luca-yansitma) | Luca yansıtma fişlerini 7'li muavinlerden çevrimdışı (offline) hazırlar. |
 | [`luca-okc`](https://github.com/taragay-mk/luca-okc) | İVD Yeni ÖKC bilgisini Luca fişi ve rapor içeren XLSX dosyasına dönüştürür. |
 | [`luca-ivd-vergi`](https://github.com/taragay-mk/luca-ivd-vergi) | İVD vergi alındı PDF'lerinden Luca için XLSX fiş oluşturur. |
+| [`luca-bank-csv`](https://github.com/taragay-mk/luca-bank-csv) | Türkiye banka ekstrelerini (VakıfBank Excel/CSV) Luca MMP uyumlu 4 sütunlu cp1254 CSV dosyalarına dönüştürür. |
 | [`mizan-analiz`](https://github.com/taragay-mk/mizan-analiz) | Mizan analitiği ve finansal kontrol aracı. |
 | [`bordro-bol`](https://github.com/taragay-mk/bordro-bol) | Luca toplu bordro PDF'ini bireysel dosyalara böler. |
 
